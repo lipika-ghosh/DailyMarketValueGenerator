@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25123.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DailyMarketValueGenerator", "DailyMarketValueGenerator\DailyMarketValueGenerator.csproj", "{0354A59A-40E2-44C1-B649-F22FD5A7A79A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DailyMarketValueGenerator.Tests", "DailyMarketValueGenerator.Tests\DailyMarketValueGenerator.Tests.csproj", "{8658E48D-F26E-4DEB-94FE-F6011AFAEE6D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0354A59A-40E2-44C1-B649-F22FD5A7A79A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0354A59A-40E2-44C1-B649-F22FD5A7A79A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0354A59A-40E2-44C1-B649-F22FD5A7A79A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0354A59A-40E2-44C1-B649-F22FD5A7A79A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8658E48D-F26E-4DEB-94FE-F6011AFAEE6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8658E48D-F26E-4DEB-94FE-F6011AFAEE6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8658E48D-F26E-4DEB-94FE-F6011AFAEE6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8658E48D-F26E-4DEB-94FE-F6011AFAEE6D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
